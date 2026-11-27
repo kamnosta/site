@@ -42,6 +42,7 @@ home_cols:
   - scenes
   - objects
   - posts
+  - reports
 
 date_format: "%y.%m.%d"
 date_format_imgs: "%y%m%d"
@@ -136,6 +137,10 @@ collections:
     order_reverse: false
     verse: true
     desc: ...
+  reports:
+    output: true
+    desc: "various"
+    no_content_on_home: true
     
 defaults:
   - scope:
@@ -209,6 +214,12 @@ defaults:
       type: ishalvingover
     values:
       layout: ishalvingover
+  - scope:
+      path: ""
+      type: reports
+    values:
+      layout: reports
+
 
 github: [metadata]
 kramdown:
