@@ -30,6 +30,7 @@ timezone: Etc/UTC
 #github: [metadata] #Why is this needed...
 emptyarray: []
 home_cols:
+  - reports
   - heartstudies
   - minimallines
   - comics
@@ -42,7 +43,6 @@ home_cols:
   - scenes
   - objects
   - posts
-  - reports
 
 date_format: "%y.%m.%d"
 date_format_imgs: "%y%m%d"

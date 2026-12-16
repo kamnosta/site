@@ -32,10 +32,10 @@ layout: home
 	{% assign idx = 0 %}
 
 	<ul class="docs-ul">
-		{% for i in (0..1) %}
+		{% for i in (0..0) %}
 			{% assign recent = recents[idx] %}
 			{% for inf in (0..999) %}
-				{% if recent.collection != "posts" and recent.collection != "reports" %}
+				{% if recent.collection != "posts" %}
 					{% assign idx = idx | plus: 1 %}
 					{% assign recent = recents[idx] %}
 				{% else %}

@@ -76,3 +76,9 @@ physically tired after finishing gta6 meow
 i streamed it w/ xbone
 
 rockstar deserves the leak btw never forget the gta 3/vc/sa "definitive edition"
+
+---
+
+*26.12.16*
+
+`#StopSafehornynormativism`
