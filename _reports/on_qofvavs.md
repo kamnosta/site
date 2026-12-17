@@ -4,6 +4,6 @@ title: "On קוs"
 
 <p class="text-align-center">*DRAFT*</p>
 
-The קוs are unnatural agents' (of a כג) agitations. Do not engage with idiots that fall in it; corruptive.
+... unnatural agents' (of a כג) ... Do not engage with ... fall ...; corruptive.
 
 <p class="text-align-center">*TBC*</p>
