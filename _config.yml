@@ -30,7 +30,6 @@ timezone: Etc/UTC
 #github: [metadata] #Why is this needed...
 emptyarray: []
 home_cols:
-  - reports
   - heartstudies
   - minimallines
   - comics
@@ -137,10 +136,6 @@ collections:
     order_reverse: false
     verse: true
     desc: ...
-  reports:
-    output: true
-    desc: "various"
-    no_content_on_home: true
     
 defaults:
   - scope:
@@ -214,12 +209,6 @@ defaults:
       type: ishalvingover
     values:
       layout: ishalvingover
-  - scope:
-      path: ""
-      type: reports
-    values:
-      layout: reports
-
 
 github: [metadata]
 kramdown:

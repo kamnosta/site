@@ -54,6 +54,8 @@ layout: home
 			{% assign idx = idx | plus: 1 %}
 		{% endfor %}
 	</ul>
+
+	<p style="font-weight: bold;"><a href="/reports" style="text-decoration: none;">/reports</a></p>
 </div>
 
 <style>
