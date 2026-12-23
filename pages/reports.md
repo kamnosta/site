@@ -6,9 +6,11 @@ permalink: /reports
 
 ## minor records.
 
-Day X
+*Day X+0*
 
 Heading home. A crowd -- they wore human skins. At *them themselves* I felt disgust. I took an avoiding path.
+
+![/imgs_reports/261223_reports_from_distance.png](/imgs_reports/261223_reports_from_distance.png)
 
 From distance the city mangled with mass. Walking out of there I thought:
 
