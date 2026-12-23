@@ -8,7 +8,7 @@ permalink: /reports
 
 Day X
 
-Heading home. A crowd -- they wore human skins. At *they themselves* I felt disgust. I took the avoiding path.
+Heading home. A crowd -- they wore human skins. At *them themselves* I felt disgust. I took an avoiding path.
 
 From distance the city mangled with mass. Walking out of there I thought:
 
