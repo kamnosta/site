@@ -4,6 +4,14 @@ title: reports
 permalink: /reports
 ---
 
+## minor records.
+
+Day X
+
+Heading home. A crowd -- they wore human skins. At *they themselves* I felt disgust. I took the avoiding path.
+
+From distance the city mangled with mass. Walking out of there I thought:
+
 ## reports
 
 ### סוs
