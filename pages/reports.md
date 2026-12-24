@@ -14,6 +14,10 @@ Heading home. A crowd -- they wore human skins. At *them themselves* I felt disg
 
 From distance the city mangled with mass. Walking out of there I thought:
 
+Superficial entities, woe...!
+
+
+
 ## reports
 
 ### סוs

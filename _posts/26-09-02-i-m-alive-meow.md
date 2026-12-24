@@ -82,3 +82,11 @@ rockstar deserves the leak btw never forget the gta 3/vc/sa "definitive edition"
 *26.12.16*
 
 `#StopSafehornynormativism`
+
+---
+
+## twoheads
+*26.12.24*
+![/imgs_sketches/261224_twoheads.png](/imgs_sketches/261224_twoheads.png)
+
+---
